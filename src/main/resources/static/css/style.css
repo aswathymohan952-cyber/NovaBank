@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f8fc;
+    color: #172033;
+}
+
+header {
+    height: 75px;
+    background: #0f2742;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    color: white;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 650px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.welcome {
+    color: #0284c7;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.1;
+    color: #102a43;
+}
+
+.hero h1 span {
+    color: #0284c7;
+}
+
+.description {
+    margin-top: 25px;
+    color: #627d98;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.primary-btn {
+    background: #0284c7;
+    color: white;
+}
+
+.secondary-btn {
+    border: 2px solid #0284c7;
+    color: #0284c7;
+}
+
+.bank-card {
+    width: 360px;
+    height: 225px;
+    padding: 25px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #111827, #0369a1);
+    color: white;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .25);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+.chip {
+    width: 45px;
+    height: 32px;
+    background: #facc15;
+    border-radius: 6px;
+    margin-top: 25px;
+}
+
+.card-number {
+    margin-top: 20px;
+    letter-spacing: 3px;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 18px;
+}
+
+.card-bottom small {
+    font-size: 8px;
+}
+
+.card-bottom p {
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.services {
+    background: white;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #102a43;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service {
+    background: #f5f8fc;
+    padding: 35px 25px;
+    border-radius: 15px;
+}
+
+.icon {
+    font-size: 40px;
+}
+
+.service h3 {
+    margin: 15px 0;
+}
+
+.service p {
+    color: #627d98;
+    line-height: 1.6;
+}
+
+footer {
+    background: #0f2742;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+footer p {
+    margin-top: 8px;
+    color: #b8c7d9;
+}
+
+.copyright {
+    font-size: 13px;
+}
+
+@media (max-width: 750px) {
+
+    header {
+        padding: 0 5%;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 5%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .bank-card {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+}
